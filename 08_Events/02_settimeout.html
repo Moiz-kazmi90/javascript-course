@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SETTIMEOUT AND SETINTERVAL</title>
+</head>
+<body>
+    <h1>Welcome back JS</h1>
+    <button id="id">stop</button>
+</body>
+<script>
+    
+   const timeup = function time() {
+      const h1=document.querySelector("h1")
+      h1.innerHTML="Moiz OR is Ki JS"
+   }
+   const timeover= setTimeout(timeup,3000)
+
+   document.querySelector("#id").
+   addEventListener('click',function () {
+     clearTimeout(timeover)
+     console.log("stopped")
+   })
+ 
+</script>
+</html>
